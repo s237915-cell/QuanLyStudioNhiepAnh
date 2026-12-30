@@ -58,7 +58,7 @@ Không sử dụng tài khoản studio thật hoặc dữ liệu khách hàng th
 ## 5. Cấu trúc dự án
 
 ```text
-TriQuang-Studio/
+QuanLyStudioNhiepAnh/
 ├── ai/                     # Giải mã, phân tích và sàng lọc ảnh
 ├── database/               # SQL, cập nhật schema, cấu hình mẫu
 ├── giao_dien/              # Giao diện PyQt6
@@ -186,7 +186,7 @@ Chạy trên cơ sở dữ liệu demo riêng. Hướng dẫn cài mới cần �
 ## 9. Thông tin đề tài
 
 - Tên đề tài: Quản lý studio nhiếp ảnh và tích hợp AI phân tích hình ảnh.
-- Tên ứng dụng: TriQuang Studio.
+- Tên ứng dụng: QuanLyStudioNhiepAnh.
 - Loại ứng dụng: Desktop Application.
 - Ngôn ngữ: Python.
 - Cơ sở dữ liệu: Microsoft SQL Server.
