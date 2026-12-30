@@ -4,7 +4,7 @@
 
 ## 1. Giới thiệu
 
-TriQuang Studio là ứng dụng desktop hỗ trợ quản lý nghiệp vụ của studio nhiếp ảnh: tiếp nhận yêu cầu đặt lịch, tổ chức lịch chụp, quản lý khách hàng, nhân viên, dịch vụ, hợp đồng, thiết bị, album và tài chính. Hệ thống tích hợp phân tích kỹ thuật ảnh nhằm hỗ trợ công việc hậu kỳ và sàng lọc ảnh.
+QuanLyStudioNhiepAnh là ứng dụng desktop hỗ trợ quản lý nghiệp vụ của studio nhiếp ảnh: tiếp nhận yêu cầu đặt lịch, tổ chức lịch chụp, quản lý khách hàng, nhân viên, dịch vụ, hợp đồng, thiết bị, album và tài chính. Hệ thống tích hợp phân tích kỹ thuật ảnh nhằm hỗ trợ công việc hậu kỳ và sàng lọc ảnh.
 
 Phần mềm được thiết kế với giao diện tiếng Việt, dành cho khách hàng tại studio và nhân sự được phân quyền.
 
