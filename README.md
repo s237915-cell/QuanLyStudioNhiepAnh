@@ -1,4 +1,4 @@
-# TRIQUANG STUDIO
+# QuanLyStudioNhiepAnh
 
 **Hệ thống quản lý studio nhiếp ảnh và tích hợp AI phân tích hình ảnh**
 
