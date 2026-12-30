@@ -1,0 +1,43 @@
+# Python / IDE / operating system
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.DS_Store
+__MACOSX/
+# Private local configuration
+.env
+.env.*
+!.env.example
+/config.py
+/database/ket_noi.py
+/studio_public.json
+/client_secret*.json
+**/credentials.json
+**/*token*.json
+*.pem
+*.key
+/dat_lai_mat_khau_admin.py
+# Customer data, local imports, private portfolio and downloaded AI model
+/luu_tru/
+/tai_nguyen/trang_chu/
+/tai_nguyen/banner/
+/tai_nguyen/landing/
+/tai_nguyen/models/face_landmarker.task
+# Backups and archives
+*.bak
+*.mdf
+*.ldf
+*.zip
+*.rar
+*.log
+/TriQuang_Backup_DonDep_*/
+/don_dep_do_an.py
+
+# Local Google credentials and caches
+**/google_tokens/
+**/credentials*.json
+**/*client_secret*.json
