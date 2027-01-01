@@ -1,7 +1,6 @@
 # QuanLyStudioNhiepAnh
-
 **Hệ thống quản lý studio nhiếp ảnh và tích hợp AI phân tích hình ảnh**
-
+**Nguyễn Trí Quang - 237915 - DH23TIN09**
 ## 1. Giới thiệu
 
 QuanLyStudioNhiepAnh là ứng dụng desktop hỗ trợ quản lý nghiệp vụ của studio nhiếp ảnh: tiếp nhận yêu cầu đặt lịch, tổ chức lịch chụp, quản lý khách hàng, nhân viên, dịch vụ, hợp đồng, thiết bị, album và tài chính. Hệ thống tích hợp phân tích kỹ thuật ảnh nhằm hỗ trợ công việc hậu kỳ và sàng lọc ảnh.
